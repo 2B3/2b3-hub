@@ -1,0 +1,25 @@
+[package]
+name = "dbergman/2b3-hub"
+version = "0.1.0"
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+
+[dependencies]
+ModuleLoader = "crusherfire/module-loader@1.0.1"
+
+GoodSignal = "stravant/goodsignal@0.3.1"
+Packet = "ivasmigins/packet@0.1.0"
+
+Promise = "evaera/promise@4.0.0"
+Trove = "sleitnick/trove@1.8.0"
+
+ReactSpring = "chriscerie/react-spring@2.0.0"
+ReactRoblox = "jsdotlua/react-roblox@17.2.1"
+React = "jsdotlua/react@17.2.1"
+
+Cmdr = "evaera/cmdr@1.12.0"
+
+Replica = "ivasmigins/replica@0.1.0"
+
+[server-dependencies]
+ProfileStore = "lm-loleris/profilestore@1.0.3"
